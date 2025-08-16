@@ -55,13 +55,11 @@ This project aims to modernize industry operations by implementing IoT (Internet
 We extend our heartfelt gratitude to the following individuals for their invaluable contributions to this project:
 
 - **Mentor and Supervisor:**
-  - Dr. Sonal Rattan
+  - Supervisor name
 
 - **Team Members:**
-  - Ashish 
-  - Vansh
-  - Kanishka
-  - Komal
+  - Student Name
+  - Student Name
 
 
 
